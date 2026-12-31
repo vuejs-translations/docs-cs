@@ -184,7 +184,7 @@ Vykreslí vstup v režimu streamování pomocí jednoduše čitelného rozhraní
       push(chunk) {
         if (chunk === null) {
           // hotovo
-          console(`render complete: ${res}`)
+          console.log(`render complete: ${res}`)
         } else {
           res += chunk
         }

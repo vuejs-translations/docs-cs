@@ -34,7 +34,7 @@ Funkce, která programově vrací virtuální DOM strom komponenty.
 
   ```ts
   interface ComponentOptions {
-    render?(this: ComponentPublicInstance) => VNodeChild
+    render?: (this: ComponentPublicInstance) => VNodeChild
   }
 
   type VNodeChild = VNodeChildAtom | VNodeArrayChildren

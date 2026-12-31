@@ -118,7 +118,7 @@ Používá se k obohacení typu instance komponenty pro podporu custom globáln�
   ```
 
   :::tip
-  Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte na [obohacování globálních vlastností](/guide/typescript/options-api#augmenting-global-properties).
+  Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte, kam obohacení typu [umístit](/guide/typescript/options-api#type-augmentation-placement).
   :::
 
 - **Viz také:** [Průvodce – Obohacování globálních vlastností](/guide/typescript/options-api#augmenting-global-properties)
@@ -140,7 +140,7 @@ Používá se k obohacení typu vlastností komponenty pro podporu custom vlastn
   ```
 
   :::tip
-  Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte na [obohacování globálních vlastností](/guide/typescript/options-api#augmenting-global-properties).
+  Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte, kam obohacení typu [umístit](/guide/typescript/options-api#type-augmentation-placement).
   :::
 
 - **Viz také:** [ Obohacování globálních vlastností](/guide/typescript/options-api#augmenting-custom-options)
@@ -167,7 +167,7 @@ Používá se k obohacení povolených TSX vlastností (props) pro použití ned
   ```
 
   :::tip
-  Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte na [obohacování globálních vlastností](/guide/typescript/options-api#augmenting-global-properties).
+  Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte, kam obohacení typu [umístit](/guide/typescript/options-api#type-augmentation-placement).
   :::
 
 ## CSSProperties {#cssproperties}
@@ -195,7 +195,7 @@ Používá se k obohacení povolených hodnot u vazeb vlastností stylů.
   ```
 
 :::tip
-Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte na [obohacování globálních vlastností](/guide/typescript/options-api#augmenting-global-properties).
+Obohacení musí být umístěno v souboru modulu `.ts` nebo `.d.ts`. Pro více informací se podívejte, kam obohacení typu [umístit](/guide/typescript/options-api#type-augmentation-placement).
 :::
 
 :::info Viz také

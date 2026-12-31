@@ -119,8 +119,8 @@ Určuje prostor pro vložený obsah uvnitř šablon.
   ```ts
   interface SlotProps {
     /**
-     * Jakékoli vlastnosti předané do <slot> budou předány jako parametry
-     * pro scoped sloty
+     * Jakékoli vlastnosti předané do <slot>, které budou
+     * předány jako parametry pro scoped sloty
      */
     [key: string]: any
     /**
