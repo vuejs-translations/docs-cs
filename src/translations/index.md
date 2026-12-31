@@ -26,6 +26,7 @@ aside: false
 
 - [العربية / Arabština](https://ar.vuejs.org/) [[zdrojové kódy](https://github.com/vuejs-translations/docs-ar)]
 - [Español / Španělština](https://vue3-spanish-docs.netlify.app/) [[zdrojové kódy](https://github.com/icarusgk/vuejs-spanish-docs)]
+- [Türkçe / Turečtina](https://vuejs-docs-tr.vercel.app/) [[zdrojové kódy](https://github.com/poyrazavsever/vuejs-docs-tr)]
 
 ## Zapojte se do překládání {#contributing-to-translations}
 
