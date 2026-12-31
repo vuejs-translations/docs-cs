@@ -436,7 +436,7 @@ export function useMachine(options) {
 
 Celá řada dalších frameworků zavedla reaktivní prvky podobné refs z Composition API Vue pod termínem „signály“:
 
-- [Solid Signals](https://docs.solidjs.com/concepts/signals)
+- [Solid Signals](https://docs.solidjs.com/concepts/reactivity)
 - [Angular Signals](https://angular.dev/guide/signals)
 - [Preact Signals](https://preactjs.com/guide/v10/signals/)
 - [Qwik Signals](https://qwik.builder.io/docs/components/state/#usesignal)
