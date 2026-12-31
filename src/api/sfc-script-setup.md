@@ -444,7 +444,7 @@ const attrs = useAttrs()
 `<script setup>` může být použito společně s normálním `<script>`. Jednoduchý `<script>` může být potřeba v případech, kdy chceme:
 
 - Deklarovat vlastnosti, které nelze vyjádřit v `<script setup>`, například `inheritAttrs` nebo custom možnosti zpřístupněné pomocí pluginů (Může být nahrazeno makrem [`defineOptions`](/api/sfc-script-setup#defineoptions) od verze 3.3+).
-- Deklarovat pojmenované exporty.
+- Exportovat pojmenovanou hodnotu, například `export const version = 1`. Čistě typové exporty, například `export interface Props { msg: string }`, mohou být umístěny i v `<script setup lang="ts">` a TypeScript je během kompilace odstraní.
 - Provést vedlejší efekty nebo vytvořit objekty, které by měly být spuštěny pouze jednou.
 
 ```vue
