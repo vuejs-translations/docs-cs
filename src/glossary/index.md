@@ -86,7 +86,7 @@ Pro více informací se podívejte na [Composition API FAQ](/guide/extras/compos
 
 ## Custom element {#custom-element}
 
-*Custom element* je funkce standardu [Web Components](#web-component), která je implementována v&nbsp;moderních webových prohlížečích. Odkazuje na schopnost používat vlastní HTML element ve vašem HTML kódu pro zahrnutí Web Compoment na daném místě stránky.
+*Custom element* je funkce standardu [Web Components](#web-component), která je implementována v&nbsp;moderních webových prohlížečích. Odkazuje na schopnost používat vlastní HTML element ve vašem HTML kódu pro zahrnutí Web Component na daném místě stránky.
 
 Vue má vestavěnou podporu pro vykreslování custom elementů a umožňuje je používat přímo v šablonách Vue komponent.
 
@@ -146,7 +146,7 @@ Definice komponenty je obvykle objekt obsahující vlastnosti. Nemusí to tak vy
 
 *Funkční komponenta* (*Functional component*) je alternativní forma komponenty, která je deklarována pomocí funkce. Tato funkce slouží jako [funkce pro vykreslení](#render-function) pro komponentu.
 
-Funkční komponenta nemůže mít vlastní stav. Také neprochází běžným životním cyklem komponenty, takže nemůžete používat lifecycle hooks. To je dělá o něco jednodušší než běžné stavové komponenty.
+Funkční komponenta nemůže mít vlastní stav. Také neprochází běžným životním cyklem komponenty, takže nemůžete používat lifecycle hooks. To ji dělá o něco jednodušší než běžné stavové komponenty.
 
 Pro více podrobností viz:
 - [Průvodce – Funkce pro vykreslení a JSX – Funkční komponenty](/guide/extras/render-function.html#functional-components)

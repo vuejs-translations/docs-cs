@@ -144,7 +144,7 @@ Komponentové testy by se měly zaměřit na veřejné rozhraní komponenty spí
 - Pro **vizuální** logiku: ověřte správný výstup vykreslování na základě zadaných vlastností (props) a slotů (slots).
 - Pro **behaviorální** logiku: ověřte správné aktualizace vykreslování nebo emitované události v reakci na události uživatelského vstupu.
 
-V následujícím příkladu ukazujeme komponentu Stepper, která obsahuje DOM element označený jako „increment“, na nějž lze kliknut. Předáváme vlastnost s názvem `max`, která zabrání inkrementaci Stepperu nad hodnotu `2`, takže pokud klikneme na tlačítko 3krát, uživatelské rozhraní by mělo stále zobrazovat hodnotu `2`.
+V následujícím příkladu ukazujeme komponentu Stepper, která obsahuje DOM element označený jako „increment“, na nějž lze kliknout. Předáváme vlastnost s názvem `max`, která zabrání inkrementaci Stepperu nad hodnotu `2`, takže pokud klikneme na tlačítko 3krát, uživatelské rozhraní by mělo stále zobrazovat hodnotu `2`.
 
 Nevíme nic o implementaci komponenty Stepper, pouze že „vstup“ je vlastnosti `max` a&nbsp;„výstup“ je stav DOM, jak ho uvidí uživatel.
 

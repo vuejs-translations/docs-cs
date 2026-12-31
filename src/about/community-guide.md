@@ -76,7 +76,7 @@ Podívejte se [Průvodce překladem](/translations/) pro více informací, jak s
 Je toho hodně, co můžete udělat, abyste pomohli Vue růst ve vaší komunitě:
 
 - **Navštivte místní setkání.** Ať už se jedná o přednášku nebo vedení workshopu, můžete své komunitě přispět tím, že pomůžete novým i zkušeným vývojářům Vue dále růst.
-- **Zorganizujte místní setkání.** Pokud ve vašem okolí ještě Vue setkaní není, můžete uspořádat své vlastní! Použijte [zdroje na events.vuejs.org](https://events.vuejs.org/resources/#getting-started), které vám pomohou uspět!
+- **Zorganizujte místní setkání.** Pokud ve vašem okolí ještě žádné Vue setkání není, můžete uspořádat své vlastní! Použijte [zdroje na events.vuejs.org](https://events.vuejs.org/resources/#getting-started), které vám pomohou uspět!
 - **Pomozte organizátorům setkání.** Při pořádání akce není nikdy příliš mnoho pomoci, proto nabídněte svou pomoc místním organizátorům, aby byla každá akce úspěšná.
 
 Pokud máte dotazy, jak se můžete více zapojit do místní Vue komunity, obraťte se na [@vuejs_events](https://www.x.com/vuejs_events) na Twitteru!

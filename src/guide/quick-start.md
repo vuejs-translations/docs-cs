@@ -422,7 +422,7 @@ Pokud SSR nepotřebujete, můžete jednoduše použít [Vite](https://vite.dev/)
 :::
 
 :::info
-Vue frameworky obvykle Vite interně používají, takže pokud nepotřebujete SSR, je přímé použití Vite místo Vue frameworku ednodušší. Zároveň však platí, že frameworky často poskytují i další funkce, například UI komponenty a styly, což může být jiný dobrý důvod, proč upřednostnit Vue framework místo prostého použití Vite.
+Vue frameworky obvykle Vite interně používají, takže pokud nepotřebujete SSR, je přímé použití Vite místo Vue frameworku jednodušší. Zároveň však platí, že frameworky často poskytují i další funkce, například UI komponenty a styly, což může být jiný dobrý důvod, proč upřednostnit Vue framework místo prostého použití Vite.
 :::
 
 ## Další kroky {#next-steps}

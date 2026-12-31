@@ -177,7 +177,7 @@ Pokud dvě rodičovské komponenty poskytují data se stejným klíčem, impleme
 
 ### Injection aliasing \* {#injection-aliasing}
 
-Pokud je pro `inject` použita syntaxe pole, jsou implementované vlastnosti vystaveny na instanci komponenty pomocí stejného klíče. Ve výše uvedeném příkladu byla vlastnost poskytnuta pod klíčem `"message"` a implementováína jako `this.message`. Lokální klíč je stejný jako injection key.
+Pokud je pro `inject` použita syntaxe pole, jsou implementované vlastnosti vystaveny na instanci komponenty pomocí stejného klíče. Ve výše uvedeném příkladu byla vlastnost poskytnuta pod klíčem `"message"` a implementována jako `this.message`. Lokální klíč je stejný jako injection key.
 
 Pokud chceme implementovat vlastnost pomocí jiného lokálního klíče, musíme pro možnost `inject` použít objektovou syntaxi:
 

@@ -411,7 +411,7 @@ V JavaScriptu je PascalCase konvencí pro třídy a prototype konstruktory – v
 Nicméně pro aplikace, které používají **pouze** globální definice komponent přes `app.component`, doporučujeme místo toho kebab-case. Důvody jsou:
 
 - Je vzácné, aby se v JavaScriptu někde odkazovalo na globální komponenty, takže dodržování konvence pro JavaScript nedává takový smysl.
-- Tyto aplikace vždy obsahují mnoho DOM-šabon, kde [kebab-case **musí** být používán](#component-name-casing-in-templates).
+- Tyto aplikace vždy obsahují mnoho DOM-šablon, kde [kebab-case **musí** být používán](#component-name-casing-in-templates).
   :::
 
 <div class="style-example style-example-bad">
@@ -866,7 +866,7 @@ Ačkoli hodnoty atributů bez mezer nemusí mít v HTML uvozovky, tato praxe ča
 </template>
 
 <template v-slot:footer>
-  <p>Zde jsou kontaktní informaceo</p>
+  <p>Zde jsou kontaktní informace</p>
 </template>
 ```
 

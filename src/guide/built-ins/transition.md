@@ -467,7 +467,7 @@ Zde je ukázka použití knihovny [GSAP](https://gsap.com/) k provedení animac�
 
 ## Znovupoužitelné přechody {#reusable-transitions}
 
-Přechody mohou být znovupoužity pomocí systému Vue komponent. Pro vytvoření znovupoužiteného přechodu můžeme vytvořit komponentu, která obaluje komponentu `<Transition>` a předává obsah slotu:
+Přechody mohou být znovupoužity pomocí systému Vue komponent. Pro vytvoření znovupoužitelného přechodu můžeme vytvořit komponentu, která obaluje komponentu `<Transition>` a předává obsah slotu:
 
 ```vue{6} [MyTransition.vue]
 <script>

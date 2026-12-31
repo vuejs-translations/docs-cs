@@ -356,7 +356,7 @@ type DefineCustomElement<
 > = new () => ElementType & {
   // Použijte $props pro definici vlastností (props) vystavených pro typovou 
   // kontrolu v šabloně. Vue specificky čte jejich definice z typu `$props`. 
-  // Pamatujte, že kombinujeme props elementu s globálními HTML atrbuty 
+  // Pamatujte, že kombinujeme props elementu s globálními HTML atributy
   // a speciálními vlastnostmi Vue.
   /** @deprecated Nepoužívejte $props na Custom Element ref, 
    *  toto je určeno pouze pro template prop typy */
